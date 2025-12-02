@@ -1,5 +1,5 @@
 ---
-title: "audreyksiu.github.io"
+title: "Audrey Siu"
 about:
   template: jolla
   image: images/avatar.png

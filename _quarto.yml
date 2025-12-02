@@ -5,10 +5,26 @@ project:
 website:
   title: "audreyksiuweb.github.io"
   navbar:
+    background: primary
+    search: true
     left:
       - href: index.qmd
-        text: Home
-      - about.qmd
+        text: " "
+        icon: house-door-fill
+      - courses.qmd
+      - cv.qmd
+      - sidebar:projects
+      - extracurriculars.qmd
+      - awards.qmd
+  sidebar:
+    - id: projects
+      title: "Projects"
+      style: "docked"
+      background: light
+      collapse-level: 2
+      contents: 
+        - projects/ASD_ISI.qmd
+        - projects/speed_hab.qmd
 
 format:
   html:

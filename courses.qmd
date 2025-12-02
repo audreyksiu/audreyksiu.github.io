@@ -1,0 +1,12 @@
+---
+title: "Courses"
+date-modified: last-modified
+---
+
+## Current Courses
+
+-   [STAT545: Exploratory Data Analysis](https://ubc-stat.github.io/STAT545.github.io/)
+
+-   MEDI 503: Patient Oriented Research
+
+## Past Courses
